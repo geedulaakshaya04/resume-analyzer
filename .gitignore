@@ -1,0 +1,18 @@
+# Python
+backend/__pycache__/
+backend/.venv/
+backend/*.pyc
+backend/.env
+backend/model/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.DS_Store

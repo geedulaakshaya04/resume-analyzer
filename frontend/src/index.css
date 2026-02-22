@@ -1,0 +1,4 @@
+/* src/index.css — global reset override */
+body {
+  margin: 0;
+}
